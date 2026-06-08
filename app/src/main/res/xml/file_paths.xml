@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    file_paths.xml
+    Defines paths for FileProvider to share files securely.
+    
+    CONCEPT: FileProvider is used to share files between apps securely.
+    When taking photos with the camera app, we need to provide a URI
+    where the camera can save the photo. FileProvider creates secure URIs.
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    
+    <!-- External files directory - for photos taken by the app -->
+    <external-files-path
+        name="journal_photos"
+        path="Pictures/" />
+    
+    <!-- Cache directory - for temporary files -->
+    <cache-path
+        name="cache"
+        path="/" />
+    
+    <!-- External cache - for temporary shared files -->
+    <external-cache-path
+        name="external_cache"
+        path="/" />
+
+</paths>

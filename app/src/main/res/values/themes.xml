@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    themes.xml
+    Defines the app's visual theme using Material Design 2 principles.
+    
+    CONCEPTS DEMONSTRATED:
+    - Material Design theming
+    - Custom color attributes
+    - Widget styling
+    - Typography
+-->
+<resources>
+
+    <!-- Base Application Theme -->
+    <style name="Theme.TravelCompanion" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/text_on_primary</item>
+        
+        <!-- Secondary brand colors -->
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_dark</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        
+        <!-- Background and surface colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        
+        <!-- Error colors -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@android:color/white</item>
+        
+        <!-- Status bar color -->
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+        
+        <!-- Default font family -->
+        <item name="android:fontFamily">sans-serif</item>
+        
+        <!-- Ripple effect color -->
+        <item name="android:colorControlHighlight">@color/ripple_light</item>
+        
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+
+    <!-- Full Screen Theme for Image Viewer -->
+    <style name="Theme.TravelCompanion.FullScreen" parent="Theme.TravelCompanion">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:colorBackground">@android:color/black</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="Widget.TravelCompanion.Toolbar" parent="Widget.MaterialComponents.Toolbar.Primary">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/text_on_primary</item>
+        <item name="subtitleTextColor">@color/text_on_primary</item>
+        <item name="navigationIconTint">@color/text_on_primary</item>
+    </style>
+
+    <!-- Card Style with Elevation -->
+    <style name="Widget.TravelCompanion.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardCornerRadius">8dp</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardBackgroundColor">@color/background_card</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="rippleColor">@color/ripple_light</item>
+    </style>
+
+    <!-- Elevated Card Style -->
+    <style name="Widget.TravelCompanion.CardView.Elevated" parent="Widget.TravelCompanion.CardView">
+        <item name="cardElevation">8dp</item>
+    </style>
+
+    <!-- Floating Action Button Style -->
+    <style name="Widget.TravelCompanion.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/accent</item>
+        <item name="tint">@color/text_on_accent</item>
+        <item name="elevation">6dp</item>
+        <item name="pressedTranslationZ">12dp</item>
+    </style>
+
+    <!-- Primary Button Style -->
+    <style name="Widget.TravelCompanion.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/text_on_primary</item>
+        <item name="backgroundTint">@color/primary</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Secondary/Outlined Button Style -->
+    <style name="Widget.TravelCompanion.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/primary</item>
+        <item name="strokeColor">@color/primary</item>
+        <item name="strokeWidth">2dp</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Text Button Style -->
+    <style name="Widget.TravelCompanion.Button.Text" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:textColor">@color/primary</item>
+        <item name="rippleColor">@color/ripple_light</item>
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <!-- Accent Button Style -->
+    <style name="Widget.TravelCompanion.Button.Accent" parent="Widget.TravelCompanion.Button">
+        <item name="backgroundTint">@color/accent</item>
+    </style>
+
+    <!-- Text Input Layout Style -->
+    <style name="Widget.TravelCompanion.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxStrokeColor">@color/primary</item>
+        <item name="hintTextColor">@color/primary</item>
+    </style>
+
+    <!-- Bottom Navigation Style -->
+    <style name="Widget.TravelCompanion.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView.Colored">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="itemIconTint">@drawable/bottom_nav_item_color</item>
+        <item name="itemTextColor">@drawable/bottom_nav_item_color</item>
+        <item name="labelVisibilityMode">labeled</item>
+        <item name="elevation">8dp</item>
+    </style>
+
+    <!-- Navigation Drawer Style -->
+    <style name="Widget.TravelCompanion.NavigationView" parent="Widget.MaterialComponents.NavigationView">
+        <item name="itemIconTint">@color/nav_item_icon</item>
+        <item name="itemTextColor">@color/text_primary</item>
+        <item name="itemBackground">@drawable/nav_item_background</item>
+    </style>
+
+    <!-- Checkbox Style -->
+    <style name="Widget.TravelCompanion.CheckBox" parent="Widget.MaterialComponents.CompoundButton.CheckBox">
+        <item name="buttonTint">@color/checkbox_checked</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Radio Button Style -->
+    <style name="Widget.TravelCompanion.RadioButton" parent="Widget.MaterialComponents.CompoundButton.RadioButton">
+        <item name="buttonTint">@color/primary</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <!-- Spinner/Dropdown Style -->
+    <style name="Widget.TravelCompanion.Spinner" parent="Widget.AppCompat.Spinner.Underlined">
+        <item name="android:background">@drawable/spinner_background</item>
+        <item name="android:popupBackground">@color/background_card</item>
+    </style>
+
+    <!-- Dialog Theme -->
+    <style name="Theme.TravelCompanion.Dialog" parent="ThemeOverlay.MaterialComponents.Dialog.Alert">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="dialogCornerRadius">12dp</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.TravelCompanion.Button.Text</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.TravelCompanion.Button.Text</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextAppearance.TravelCompanion.Headline1" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.TravelCompanion.Headline2" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.TravelCompanion.Body1" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.TravelCompanion.Body2" parent="TextAppearance.MaterialComponents.Body2">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.TravelCompanion.Caption" parent="TextAppearance.MaterialComponents.Caption">
+        <item name="android:textColor">@color/text_hint</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <!-- Chip Style -->
+    <style name="Widget.TravelCompanion.Chip" parent="Widget.MaterialComponents.Chip.Choice">
+        <item name="chipBackgroundColor">@color/background_dark</item>
+        <item name="chipStrokeColor">@color/divider</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- Progress Indicator Style -->
+    <style name="Widget.TravelCompanion.ProgressIndicator" parent="Widget.MaterialComponents.LinearProgressIndicator">
+        <item name="indicatorColor">@color/primary</item>
+        <item name="trackColor">@color/divider</item>
+        <item name="trackCornerRadius">4dp</item>
+    </style>
+
+</resources>

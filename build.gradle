@@ -1,0 +1,13 @@
+// build.gradle (Project Level)
+// This is the top-level build file for the entire project
+// It defines common configurations for all modules
+
+plugins {
+    id 'com.android.application' version '8.1.0' apply false
+    id 'com.android.library' version '8.1.0' apply false
+}
+
+// Task to clean the build directory
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

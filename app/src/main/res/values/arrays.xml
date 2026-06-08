@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    arrays.xml
+    String arrays for Spinners and other list-based UI elements.
+    
+    CONCEPT: String arrays are used to populate Spinners (dropdown menus)
+-->
+<resources>
+    
+    <!-- Transportation Options for Spinner -->
+    <string-array name="transportation_options">
+        <item>@string/transport_flight</item>
+        <item>@string/transport_car</item>
+        <item>@string/transport_train</item>
+        <item>@string/transport_bus</item>
+        <item>@string/transport_cruise</item>
+        <item>@string/transport_other</item>
+    </string-array>
+    
+    <!-- Accommodation Options for Spinner -->
+    <string-array name="accommodation_options">
+        <item>@string/accommodation_hotel</item>
+        <item>@string/accommodation_airbnb</item>
+        <item>@string/accommodation_hostel</item>
+        <item>@string/accommodation_resort</item>
+        <item>@string/accommodation_camping</item>
+        <item>@string/accommodation_friends</item>
+    </string-array>
+    
+    <!-- Packing Categories for Spinner -->
+    <string-array name="packing_categories">
+        <item>@string/category_clothing</item>
+        <item>@string/category_toiletries</item>
+        <item>@string/category_electronics</item>
+        <item>@string/category_documents</item>
+        <item>@string/category_other</item>
+    </string-array>
+    
+    <!-- Currency Options for Settings -->
+    <string-array name="currency_options">
+        <item>USD ($)</item>
+        <item>EUR (€)</item>
+        <item>GBP (£)</item>
+        <item>JPY (¥)</item>
+        <item>CAD (C$)</item>
+        <item>AUD (A$)</item>
+    </string-array>
+    
+    <!-- Date Format Options for Settings -->
+    <string-array name="date_format_options">
+        <item>MM/dd/yyyy</item>
+        <item>dd/MM/yyyy</item>
+        <item>yyyy-MM-dd</item>
+        <item>MMM dd, yyyy</item>
+    </string-array>
+    
+    <!-- Theme Options for Settings -->
+    <string-array name="theme_options">
+        <item>@string/theme_light</item>
+        <item>@string/theme_dark</item>
+        <item>@string/theme_system</item>
+    </string-array>
+    
+    <!-- Reminder Days Options -->
+    <string-array name="reminder_days_options">
+        <item>1 day before</item>
+        <item>3 days before</item>
+        <item>7 days before</item>
+        <item>14 days before</item>
+        <item>30 days before</item>
+    </string-array>
+    
+    <!-- Sort Options for Trips -->
+    <string-array name="trip_sort_options">
+        <item>Date (Newest First)</item>
+        <item>Date (Oldest First)</item>
+        <item>Destination (A-Z)</item>
+        <item>Destination (Z-A)</item>
+        <item>Budget (High to Low)</item>
+        <item>Budget (Low to High)</item>
+    </string-array>
+    
+</resources>

@@ -1,0 +1,206 @@
+[
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_item_packing.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\item_packing.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_dialog_add_packing_item.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\dialog_add_packing_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_spinner_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\spinner_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_settings.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_camera.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_camera.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_calendar.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_calendar.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_photo.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_photo.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_item_journal.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\item_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_nav_item_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\nav_item_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_gradient_overlay.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\gradient_overlay.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_edit.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_edit.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_badge_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\badge_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_location.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_location.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_close.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_close.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_delete.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_delete.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\mipmap-hdpi\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_trips.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_trips.xml"
+    },
+    {
+        "merged": "com.travelcompanion.app-merged_res-49:/layout_activity_trip_details.xml.flat",
+        "source": "com.travelcompanion.app-main-51:/layout/activity_trip_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_more_vert.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_more_vert.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_bottom_nav_item_color.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\bottom_nav_item_color.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_add_edit_trip.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_add_edit_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_full_screen_image.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_full_screen_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_fragment_settings.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_fragment_about.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\fragment_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_nav_header_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\nav_header_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_travel.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_travel.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\menu_drawer_menu.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\menu\\drawer_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_trip_details.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_trip_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_add_journal_entry.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_add_journal_entry.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\menu_menu_trip_options.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\menu\\menu_trip_options.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_circle_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\circle_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_packing_list.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_packing_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_fragment_home.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_checklist.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_checklist.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_item_trip.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\item_trip.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_travel_journal.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_travel_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\mipmap-hdpi\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_input_background.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\input_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_nav_header.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\nav_header.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\layout_fragment_trips.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\layout\\fragment_trips.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_budget.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_budget.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_journal.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_journal.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\drawable_ic_info.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\drawable\\ic_info.xml"
+    },
+    {
+        "merged": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-merged_res-49:\\menu_bottom_nav_trip.xml.flat",
+        "source": "C:\\Users\\aa\\.gradle\\daemon\\8.2\\com.travelcompanion.app-main-51:\\menu\\bottom_nav_trip.xml"
+    }
+]

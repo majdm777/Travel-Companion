@@ -1,0 +1,450 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3    AndroidManifest.xml
+4    This file declares the app's components, permissions, and configuration.
+5    
+6    CONCEPTS DEMONSTRATED:
+7    - Activity declarations with intent filters
+8    - Runtime permissions for camera and storage
+9    - FileProvider for secure file sharing between apps
+10    - BroadcastReceiver for alarm handling
+11    - Theme and application configuration
+12-->
+13<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+14    package="com.travelcompanion"
+15    android:versionCode="1"
+16    android:versionName="1.0" >
+17
+18    <uses-sdk
+19        android:minSdkVersion="26"
+20        android:targetSdkVersion="34" />
+21
+22    <!-- PERMISSIONS -->
+23    <!-- Camera permission for taking photos in Travel Journal -->
+24    <uses-permission android:name="android.permission.CAMERA" />
+24-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:18:5-65
+24-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:18:22-62
+25
+26    <!-- Storage permissions for saving and reading photos -->
+27    <uses-permission
+27-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:21:5-22:38
+28        android:name="android.permission.READ_EXTERNAL_STORAGE"
+28-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:21:22-77
+29        android:maxSdkVersion="32" />
+29-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:22:9-35
+30    <uses-permission
+30-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:23:5-25:40
+31        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+31-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:23:22-78
+32        android:maxSdkVersion="28" />
+32-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:24:9-35
+33
+34    <!-- For Android 13+ (API 33+) - granular media permissions -->
+35    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+35-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:28:5-76
+35-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:28:22-73
+36
+37    <!-- Internet permission for Volley network requests -->
+38    <uses-permission android:name="android.permission.INTERNET" />
+38-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:31:5-67
+38-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:31:22-64
+39    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+39-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:32:5-79
+39-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:32:22-76
+40
+41    <!-- NOTIFICATION PERMISSIONS -->
+42    <!-- Required for Android 13+ (API 33+) to post notifications -->
+43    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+43-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:36:5-77
+43-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:36:22-74
+44
+45    <!-- Vibrate permission for notification vibration -->
+46    <uses-permission android:name="android.permission.VIBRATE" />
+46-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:39:5-66
+46-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:39:22-63
+47
+48    <!-- ALARM PERMISSIONS -->
+49    <!-- Required to receive alarms after device reboot -->
+50    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+50-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:43:5-81
+50-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:43:22-78
+51
+52    <!-- Required for exact alarms on Android 12+ (API 31+) -->
+53    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+53-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:46:5-79
+53-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:46:22-76
+54
+55    <!-- Alternative for Android 13+ if SCHEDULE_EXACT_ALARM is not granted -->
+56    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+56-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:49:5-74
+56-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:49:22-71
+57
+58    <!-- Wake lock for ensuring alarm processing completes -->
+59    <uses-permission android:name="android.permission.WAKE_LOCK" />
+59-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:52:5-68
+59-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:52:22-65
+60
+61    <!-- Camera feature declaration (not required, but recommended) -->
+62    <uses-feature
+62-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:55:5-57:36
+63        android:name="android.hardware.camera"
+63-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:56:9-47
+64        android:required="false" />
+64-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:57:9-33
+65
+66    <permission
+66-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+67        android:name="com.travelcompanion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+67-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+68        android:protectionLevel="signature" />
+68-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+69
+70    <uses-permission android:name="com.travelcompanion.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+70-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+70-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+71
+72    <application
+72-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:59:5-208:19
+73        android:name="com.travelcompanion.TravelCompanionApp"
+73-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:60:9-43
+74        android:allowBackup="true"
+74-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:61:9-35
+75        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+75-->[androidx.core:core:1.9.0] C:\Users\aa\.gradle\caches\transforms-3\6b8f70eacaea457f2c8ec8c1d2a003d3\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+76        android:dataExtractionRules="@xml/data_extraction_rules"
+76-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:62:9-65
+77        android:debuggable="true"
+78        android:extractNativeLibs="false"
+79        android:fullBackupContent="@xml/backup_rules"
+79-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:63:9-54
+80        android:icon="@mipmap/ic_launcher"
+80-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:64:9-43
+81        android:label="@string/app_name"
+81-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:65:9-41
+82        android:roundIcon="@mipmap/ic_launcher_round"
+82-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:66:9-54
+83        android:supportsRtl="true"
+83-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:67:9-35
+84        android:testOnly="true"
+85        android:theme="@style/Theme.TravelCompanion" >
+85-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:68:9-53
+86
+87        <!-- MAIN ACTIVITY -->
+88        <!-- Entry point with Navigation Drawer -->
+89        <activity
+89-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:73:9-82:20
+90            android:name="com.travelcompanion.MainActivity"
+90-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:74:13-41
+91            android:exported="true"
+91-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:75:13-36
+92            android:label="@string/app_name"
+92-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:76:13-45
+93            android:theme="@style/Theme.TravelCompanion" >
+93-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:77:13-57
+94            <intent-filter>
+94-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:78:13-81:29
+95                <action android:name="android.intent.action.MAIN" />
+95-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:79:17-69
+95-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:79:25-66
+96
+97                <category android:name="android.intent.category.LAUNCHER" />
+97-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:80:17-77
+97-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:80:27-74
+98            </intent-filter>
+99        </activity>
+100
+101        <!-- TRIP DETAILS ACTIVITY -->
+102        <!-- Shows trip information with Bottom Navigation for sub-pages -->
+103        <activity
+103-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:86:9-94:20
+104            android:name="com.travelcompanion.TripDetailsActivity"
+104-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:87:13-48
+105            android:exported="false"
+105-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:88:13-37
+106            android:label="@string/trip_details"
+106-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:89:13-49
+107            android:parentActivityName="com.travelcompanion.MainActivity" >
+107-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:90:13-55
+108            <meta-data
+108-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+109                android:name="android.support.PARENT_ACTIVITY"
+109-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+110                android:value=".MainActivity" />
+110-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+111        </activity>
+112
+113        <!-- ADD/EDIT TRIP ACTIVITY -->
+114        <!-- Form for creating or editing trips -->
+115        <activity
+115-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:98:9-107:20
+116            android:name="com.travelcompanion.AddEditTripActivity"
+116-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:99:13-48
+117            android:exported="false"
+117-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:100:13-37
+118            android:label="@string/add_trip"
+118-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:101:13-45
+119            android:parentActivityName="com.travelcompanion.MainActivity"
+119-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:102:13-55
+120            android:windowSoftInputMode="adjustResize" >
+120-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:103:13-55
+121            <meta-data
+121-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+122                android:name="android.support.PARENT_ACTIVITY"
+122-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+123                android:value=".MainActivity" />
+123-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+124        </activity>
+125
+126        <!-- PACKING LIST ACTIVITY -->
+127        <!-- Manages packing items for a specific trip -->
+128        <activity
+128-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:111:9-119:20
+129            android:name="com.travelcompanion.PackingListActivity"
+129-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:112:13-48
+130            android:exported="false"
+130-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:113:13-37
+131            android:label="@string/packing_list"
+131-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:114:13-49
+132            android:parentActivityName="com.travelcompanion.TripDetailsActivity" >
+132-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:115:13-62
+133            <meta-data
+133-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+134                android:name="android.support.PARENT_ACTIVITY"
+134-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+135                android:value=".TripDetailsActivity" />
+135-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+136        </activity>
+137
+138        <!-- TRAVEL JOURNAL ACTIVITY -->
+139        <!-- Displays journal entries with photos -->
+140        <activity
+140-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:123:9-131:20
+141            android:name="com.travelcompanion.TravelJournalActivity"
+141-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:124:13-50
+142            android:exported="false"
+142-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:125:13-37
+143            android:label="@string/travel_journal"
+143-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:126:13-51
+144            android:parentActivityName="com.travelcompanion.TripDetailsActivity" >
+144-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:127:13-62
+145            <meta-data
+145-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+146                android:name="android.support.PARENT_ACTIVITY"
+146-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+147                android:value=".TripDetailsActivity" />
+147-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+148        </activity>
+149
+150        <!-- ADD JOURNAL ENTRY ACTIVITY -->
+151        <!-- Form for creating new journal entries with camera integration -->
+152        <activity
+152-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:135:9-144:20
+153            android:name="com.travelcompanion.AddJournalEntryActivity"
+153-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:136:13-52
+154            android:exported="false"
+154-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:137:13-37
+155            android:label="@string/add_journal_entry"
+155-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:138:13-54
+156            android:parentActivityName="com.travelcompanion.TravelJournalActivity"
+156-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:139:13-64
+157            android:windowSoftInputMode="adjustResize" >
+157-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:140:13-55
+158            <meta-data
+158-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+159                android:name="android.support.PARENT_ACTIVITY"
+159-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+160                android:value=".TravelJournalActivity" />
+160-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+161        </activity>
+162
+163        <!-- FULL SCREEN IMAGE ACTIVITY -->
+164        <!-- Displays journal photos in full screen -->
+165        <activity
+165-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:148:9-153:20
+166            android:name="com.travelcompanion.FullScreenImageActivity"
+166-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:149:13-52
+167            android:exported="false"
+167-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:150:13-37
+168            android:label="@string/view_photo"
+168-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:151:13-47
+169            android:theme="@style/Theme.TravelCompanion.FullScreen" >
+169-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:152:13-68
+170        </activity>
+171
+172        <!-- SETTINGS ACTIVITY -->
+173        <!-- App preferences and settings -->
+174        <activity
+174-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:157:9-165:20
+175            android:name="com.travelcompanion.SettingsActivity"
+175-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:158:13-45
+176            android:exported="false"
+176-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:159:13-37
+177            android:label="@string/settings"
+177-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:160:13-45
+178            android:parentActivityName="com.travelcompanion.MainActivity" >
+178-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:161:13-55
+179            <meta-data
+179-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:91:13-93:49
+180                android:name="android.support.PARENT_ACTIVITY"
+180-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:92:17-63
+181                android:value=".MainActivity" />
+181-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:93:17-46
+182        </activity>
+183
+184        <!-- BROADCAST RECEIVERS -->
+185
+186
+187        <!-- Trip Reminder Receiver -->
+188        <!-- Handles alarm broadcasts for trip reminders -->
+189        <!-- CONCEPT: BroadcastReceiver for handling scheduled alarms -->
+190        <receiver
+190-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:172:9-179:20
+191            android:name="com.travelcompanion.notifications.TripReminderReceiver"
+191-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:173:13-63
+192            android:enabled="true"
+192-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:174:13-35
+193            android:exported="false" >
+193-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:175:13-37
+194            <intent-filter>
+194-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:176:13-178:29
+195                <action android:name="com.travelcompanion.ACTION_TRIP_REMINDER" />
+195-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:177:17-83
+195-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:177:25-80
+196            </intent-filter>
+197        </receiver>
+198
+199        <!-- Boot Completed Receiver -->
+200        <!-- Reschedules alarms after device reboot -->
+201        <!-- CONCEPT: BOOT_COMPLETED to restore alarms after reboot -->
+202        <receiver
+202-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:184:9-193:20
+203            android:name="com.travelcompanion.notifications.BootCompletedReceiver"
+203-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:185:13-64
+204            android:enabled="true"
+204-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:186:13-35
+205            android:exported="true" >
+205-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:187:13-36
+206            <intent-filter>
+206-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:188:13-192:29
+207                <action android:name="android.intent.action.BOOT_COMPLETED" />
+207-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:189:17-79
+207-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:189:25-76
+208                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+208-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:190:17-82
+208-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:190:25-79
+209                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+209-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:191:17-84
+209-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:191:25-81
+210            </intent-filter>
+211        </receiver>
+212
+213        <!-- FILE PROVIDER -->
+214        <!-- Required for sharing files (photos) with camera app securely -->
+215        <!-- CONCEPT: FileProvider allows secure file sharing between apps -->
+216        <provider
+217            android:name="androidx.core.content.FileProvider"
+217-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:199:13-62
+218            android:authorities="com.travelcompanion.fileprovider"
+218-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:200:13-64
+219            android:exported="false"
+219-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:201:13-37
+220            android:grantUriPermissions="true" >
+220-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:202:13-47
+221            <meta-data
+221-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:203:13-205:54
+222                android:name="android.support.FILE_PROVIDER_PATHS"
+222-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:204:17-67
+223                android:resource="@xml/file_paths" />
+223-->C:\Users\aa\AndroidStudioProjects\travel-planner-journal\ComprehensiveTravelCompanion\app\src\main\AndroidManifest.xml:205:17-51
+224        </provider>
+225
+226        <service
+226-->[androidx.room:room-runtime:2.6.0] C:\Users\aa\.gradle\caches\transforms-3\9c5ed4d450eeaa4e16704787095f303e\transformed\room-runtime-2.6.0\AndroidManifest.xml:24:9-28:63
+227            android:name="androidx.room.MultiInstanceInvalidationService"
+227-->[androidx.room:room-runtime:2.6.0] C:\Users\aa\.gradle\caches\transforms-3\9c5ed4d450eeaa4e16704787095f303e\transformed\room-runtime-2.6.0\AndroidManifest.xml:25:13-74
+228            android:directBootAware="true"
+228-->[androidx.room:room-runtime:2.6.0] C:\Users\aa\.gradle\caches\transforms-3\9c5ed4d450eeaa4e16704787095f303e\transformed\room-runtime-2.6.0\AndroidManifest.xml:26:13-43
+229            android:exported="false" />
+229-->[androidx.room:room-runtime:2.6.0] C:\Users\aa\.gradle\caches\transforms-3\9c5ed4d450eeaa4e16704787095f303e\transformed\room-runtime-2.6.0\AndroidManifest.xml:27:13-37
+230
+231        <provider
+231-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+232            android:name="androidx.startup.InitializationProvider"
+232-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+233            android:authorities="com.travelcompanion.androidx-startup"
+233-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+234            android:exported="false" >
+234-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+235            <meta-data
+235-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+236                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+236-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+237                android:value="androidx.startup" />
+237-->[androidx.emoji2:emoji2:1.2.0] C:\Users\aa\.gradle\caches\transforms-3\33b86a1459d939fb864d200f62747636\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+238            <meta-data
+238-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\aa\.gradle\caches\transforms-3\1ae962b40450a01bd7c180dc2b265cb1\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+239                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+239-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\aa\.gradle\caches\transforms-3\1ae962b40450a01bd7c180dc2b265cb1\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+240                android:value="androidx.startup" />
+240-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\aa\.gradle\caches\transforms-3\1ae962b40450a01bd7c180dc2b265cb1\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+241            <meta-data
+241-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+242                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+242-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+243                android:value="androidx.startup" />
+243-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+244        </provider>
+245
+246        <uses-library
+246-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:25:9-27:40
+247            android:name="androidx.window.extensions"
+247-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:26:13-54
+248            android:required="false" />
+248-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:27:13-37
+249        <uses-library
+249-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:28:9-30:40
+250            android:name="androidx.window.sidecar"
+250-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:29:13-51
+251            android:required="false" />
+251-->[androidx.window:window:1.0.0] C:\Users\aa\.gradle\caches\transforms-3\3d5ce0c8190b865118db7d1bfe6a08fd\transformed\window-1.0.0\AndroidManifest.xml:30:13-37
+252
+253        <receiver
+253-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+254            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+254-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+255            android:directBootAware="false"
+255-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+256            android:enabled="true"
+256-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+257            android:exported="true"
+257-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+258            android:permission="android.permission.DUMP" >
+258-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+259            <intent-filter>
+259-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+260                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+260-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+260-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+261            </intent-filter>
+262            <intent-filter>
+262-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+263                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+263-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+263-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+264            </intent-filter>
+265            <intent-filter>
+265-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+266                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+266-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+266-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+267            </intent-filter>
+268            <intent-filter>
+268-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+269                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+269-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+269-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\aa\.gradle\caches\transforms-3\2dac5e1d7d37ad2248dc44303c98de0d\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+270            </intent-filter>
+271        </receiver>
+272    </application>
+273
+274</manifest>

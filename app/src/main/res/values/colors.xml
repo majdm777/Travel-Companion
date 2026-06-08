@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    colors.xml
+    Defines the color palette for the Travel Companion app.
+    
+    Design Vision:
+    - Deep teal primary (#00796B) for a travel/nature feel
+    - Coral accent (#FF6F61) for call-to-action elements
+    - Clean whites and subtle grays for backgrounds
+-->
+<resources>
+    <!-- Primary Colors - Deep Teal -->
+    <color name="primary">#00796B</color>
+    <color name="primary_dark">#004D40</color>
+    <color name="primary_light">#4DB6AC</color>
+    <color name="primary_variant">#00695C</color>
+    
+    <!-- Accent/Secondary Colors - Coral -->
+    <color name="accent">#FF6F61</color>
+    <color name="accent_dark">#E55A4F</color>
+    <color name="accent_light">#FF8A80</color>
+    <color name="secondary">#FF6F61</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FAFAFA</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="background_dark">#F5F5F5</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    
+    <!-- Divider and Border Colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#BDBDBD</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Trip Status Badge Colors -->
+    <color name="status_upcoming">#2196F3</color>
+    <color name="status_ongoing">#4CAF50</color>
+    <color name="status_completed">#9E9E9E</color>
+    <color name="status_cancelled">#F44336</color>
+    
+    <!-- Category Colors for Packing List -->
+    <color name="category_clothing">#7E57C2</color>
+    <color name="category_toiletries">#26A69A</color>
+    <color name="category_electronics">#42A5F5</color>
+    <color name="category_documents">#FFA726</color>
+    <color name="category_other">#78909C</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#00796B</color>
+    <color name="gradient_end">#004D40</color>
+    
+    <!-- Ripple and Touch Feedback -->
+    <color name="ripple_light">#20000000</color>
+    <color name="ripple_dark">#20FFFFFF</color>
+    
+    <!-- Navigation Drawer -->
+    <color name="nav_item_selected">#E0F2F1</color>
+    <color name="nav_item_icon">#00796B</color>
+    
+    <!-- Overlay Colors -->
+    <color name="overlay_dark">#80000000</color>
+    <color name="overlay_light">#40FFFFFF</color>
+    
+    <!-- Checkbox and Switch Colors -->
+    <color name="checkbox_checked">#00796B</color>
+    <color name="checkbox_unchecked">#757575</color>
+</resources>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    drawer_menu.xml - Navigation Drawer Menu Items
+    
+    CONCEPT: Menu Resources
+    - Defines navigation items for the drawer
+    - Each item has an id, icon, and title
+    - Groups organize related items
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Main Navigation Group -->
+    <group android:checkableBehavior="single">
+        
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="@string/nav_home" />
+
+        <item
+            android:id="@+id/nav_my_trips"
+            android:icon="@drawable/ic_trips"
+            android:title="@string/nav_my_trips" />
+
+    </group>
+
+    <!-- Divider -->
+    <item android:title="">
+        <menu>
+            
+            <!-- Settings Group -->
+            <group android:checkableBehavior="single">
+                
+                <item
+                    android:id="@+id/nav_settings"
+                    android:icon="@drawable/ic_settings"
+                    android:title="@string/nav_settings" />
+
+                <item
+                    android:id="@+id/nav_about"
+                    android:icon="@drawable/ic_info"
+                    android:title="@string/nav_about" />
+
+            </group>
+            
+        </menu>
+    </item>
+
+</menu>

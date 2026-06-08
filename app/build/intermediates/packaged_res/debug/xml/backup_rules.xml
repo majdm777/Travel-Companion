@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    backup_rules.xml
+    Rules for Android Auto Backup (pre-Android 12)
+-->
+<full-backup-content>
+    <!-- Include database files -->
+    <include domain="database" path="." />
+    <!-- Include shared preferences -->
+    <include domain="sharedpref" path="." />
+    <!-- Exclude cache to save backup space -->
+    <exclude domain="cache" path="." />
+</full-backup-content>

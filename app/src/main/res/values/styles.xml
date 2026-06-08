@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    styles.xml (legacy) - redirects to themes.xml
+    Kept for compatibility with older code references
+-->
+<resources>
+    <!-- Base application theme - see themes.xml for full definition -->
+</resources>
